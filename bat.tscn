@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dt15fcww32i6o"]
+
+[ext_resource type="PackedScene" uid="uid://diny8wqfapwmh" path="res://enemy.tscn" id="1_tofr1"]
+[ext_resource type="Texture2D" uid="uid://d4b23rqg7sq4c" path="res://art/dungeon/Tiles/tile_0120.png" id="2_vobq3"]
+
+[node name="Enemy" unique_id=977250059 instance=ExtResource("1_tofr1")]
+speed = 110.0
+max_health = 1
+health_per_wave = 0.5
+reward = 4
+
+[node name="Sprite2D" parent="." index="0" unique_id=1547806066]
+texture = ExtResource("2_vobq3")

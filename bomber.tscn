@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b5j3d62yfxjc1"]
+
+[ext_resource type="PackedScene" uid="uid://ypkclky80n54" path="res://tower.tscn" id="1_al2qj"]
+[ext_resource type="Texture2D" uid="uid://dkoittuxfmawt" path="res://art/dungeon/Tiles/tile_0087.png" id="2_ypy8i"]
+
+[node name="Tower" unique_id=366609608 instance=ExtResource("1_al2qj")]
+tower_name = "Bomber"
+cost = 50
+damage = 2
+splash_radius = 28.0
+attack_range = 80.0
+
+[node name="Sprite2D" parent="." index="0" unique_id=2077301158]
+texture = ExtResource("2_ypy8i")

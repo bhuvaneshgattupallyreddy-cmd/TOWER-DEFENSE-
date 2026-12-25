@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://qjfls57cru2o"]
+
+[ext_resource type="PackedScene" uid="uid://ypkclky80n54" path="res://tower.tscn" id="1_knv3h"]
+[ext_resource type="Texture2D" uid="uid://bn4qfa0sekfc7" path="res://art/dungeon/Tiles/tile_0099.png" id="2_nsyys"]
+
+[node name="Tower" unique_id=366609608 instance=ExtResource("1_knv3h")]
+tower_name = "Archer"
+cost = 30
+attack_range = 100.0
+fire_rate = 1.8
+
+[node name="Sprite2D" parent="." index="0" unique_id=2077301158]
+texture = ExtResource("2_nsyys")
